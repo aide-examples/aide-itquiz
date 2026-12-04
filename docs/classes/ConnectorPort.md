@@ -40,9 +40,15 @@ facts compound, which is why it is worth stating here rather than only in the fr
 
 ```json
 [
-{"name":"product_type","caption":"de:Produktart","type":"ProductType","uk":1,"description":"The kind of thing that has the socket","example":"Device"},
-{"name":"connector","caption":"de:Anschluss","type":"Connector","uk":1,"description":"The kind of socket it has","example":"HDMI"}
+{"name":"product_type","caption":"de:Produktart","type":"ProductType","description":"The kind of thing that has the socket","example":"Device"},
+{"name":"connector","caption":"de:Anschluss","type":"Connector","description":"The kind of socket it has","example":"HDMI"}
 ]
+```
+
+## Unique Keys
+
+```json
+{"key":1,"columns":["product_type","connector"]}
 ```
 
 

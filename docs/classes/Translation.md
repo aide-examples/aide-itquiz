@@ -115,9 +115,9 @@ ein/eine/ein. Storing the two separately would let them disagree about one noun.
 
 ```json
 [
-{"name":"subject_entity","caption":"de:Gegenstand (Art)","type":"EntityKind","uk":1,"description":"WHICH KIND of record this row translates. Half of a polymorphic reference — the other half is `subject_id`, and the two are declared together in the H1 line so the CRUD table renders them as one navigable cell","example":"StorageMedium"},
-{"name":"subject_id","caption":"de:Gegenstand (ID)","type":"int","uk":1,"description":"Its id, in the table `subject_entity` names. A SEED writes the NAME here and the loader swaps in the id (aide-rap#513), exactly as it does for an ordinary foreign key — a raw id in a seed file shifts the moment the referenced seed is reordered","example":7},
-{"name":"language","caption":"de:Sprache","type":"Language","uk":1,"description":"Which language this wording is in","example":"de"},
+{"name":"subject_entity","caption":"de:Gegenstand (Art)","type":"EntityKind","description":"WHICH KIND of record this row translates. Half of a polymorphic reference — the other half is `subject_id`, and the two are declared together in the H1 line so the CRUD table renders them as one navigable cell","example":"StorageMedium"},
+{"name":"subject_id","caption":"de:Gegenstand (ID)","type":"int","description":"Its id, in the table `subject_entity` names. A SEED writes the NAME here and the loader swaps in the id (aide-rap#513), exactly as it does for an ordinary foreign key — a raw id in a seed file shifts the moment the referenced seed is reordered","example":7},
+{"name":"language","caption":"de:Sprache","type":"Language","description":"Which language this wording is in","example":"de"},
 {"name":"name","type":"string","description":"The word in that language — what the learner is meant to end up knowing","example":"Suchmaschine"},
 {"name":"purpose","caption":"de:Zweck","type":"longString","optional":true,"description":"What it is FOR, in that language, in one sentence a layperson understands. A PREDICATE and lower-case, like the English one it stands in for — it is substituted into several frames and only a predicate fits them all","example":"führt ein Verzeichnis von Webseiten und findet Seiten darin — und ist selbst eine Website"},
 {"name":"looks_like","caption":"de:Aussehen","type":"longString","optional":true,"description":"How to recognise the thing by eye, in that language. The one field here written for somebody LOOKING rather than reading, and it belongs in a translation for the same reason `purpose` does: a sentence describing a shape is prose, not a measurement","example":"eine quadratische Plastikhülle, etwa neun Zentimeter breit, mit einem verschiebbaren Metallschieber"},
@@ -127,6 +127,12 @@ ein/eine/ein. Storing the two separately would let them disagree about one noun.
 {"name":"genitive","caption":"de:Genitiv","type":"string","optional":true,"description":"The noun in the GENITIVE, where the language inflects it. Stored and not derived: the ending follows a rule with exceptions — „des Browsers\", „eines Office-Pakets\", but „einer Suchmaschine\" unchanged — and a rule with exceptions would put a wrong sentence in front of a learner. Absent means the name is already the genitive form, which holds for every feminine noun and for English","example":"Office-Pakets"},
 {"name":"note","caption":"de:Notiz","type":"longString","optional":true,"description":"A true remark in that language, shown after an answer","example":"Viele stellen eine Suchmaschine als Startseite des Browsers ein — daher wirken die beiden wie ein Ding"}
 ]
+```
+
+## Unique Keys
+
+```json
+{"key":1,"columns":["subject_entity","subject_id","language"]}
 ```
 
 ## Actions

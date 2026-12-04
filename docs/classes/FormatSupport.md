@@ -51,11 +51,17 @@ strength: the later value contains the earlier one.
 
 ```json
 [
-{"name":"product","caption":"de:Produkt","type":"Product","uk":1,"description":"The program","example":"Chrome"},
-{"name":"format","caption":"de:Dateiformat","type":"FileFormat","uk":1,"description":"The kind of file","example":"PDF"},
+{"name":"product","caption":"de:Produkt","type":"Product","description":"The program","example":"Chrome"},
+{"name":"format","caption":"de:Dateiformat","type":"FileFormat","description":"The kind of file","example":"PDF"},
 {"name":"support","caption":"de:Unterstützung","type":"FileSupport","description":"What it can do with it. `edit` includes `view` — see Types.md, the order of the enum is the strength","example":"view"},
 {"name":"note","caption":"de:Notiz","type":"longString","optional":true,"description":"A true remark about THIS pairing, where there is one worth showing","example":"Every browser shows a PDF today, which is why nobody installs a reader any more"}
 ]
+```
+
+## Unique Keys
+
+```json
+{"key":1,"columns":["product","format"]}
 ```
 
 ## Error Messages
