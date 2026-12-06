@@ -13,6 +13,8 @@
     // =========================================================================
 
     // Next free port after gametracker (18393). `--aitest` overrides to 18349.
+    // Database: the engine this system is built for; the connection (host, port, schema) stays in config.local.json — aide-rap#797
+    "db": { "engine": "sqlite" },
     "port": 18394,
     // System Owner — named in the header (aide-rap#671): the installation's operator.
     "owner": "Gero Scholz",
