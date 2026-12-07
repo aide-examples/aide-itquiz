@@ -201,7 +201,7 @@
     $('q-text').textContent = '…';
     try {
       const r = await fetch(`${QUESTION_URL}?lang=${state.lang}`, { credentials: 'same-origin' });
-      if (!r.ok) throw new Error(String(r.status));
+      if (!r.ok) throw new Error(ErrorMessage.errorMessageOf(await r.json().catch(() => null), String(r.status)));
       state.question = await r.json();
       paint();
     } catch (_) {
@@ -368,7 +368,7 @@
         ...(q.claims ? { claims: JSON.stringify(q.claims) } : {}),
       });
       const r = await fetch(`${VERDICT_URL}?${qs}`, { credentials: 'same-origin' });
-      if (!r.ok) throw new Error(String(r.status));
+      if (!r.ok) throw new Error(ErrorMessage.errorMessageOf(await r.json().catch(() => null), String(r.status)));
       const verdict = await r.json();
 
       // Then the recording, which may legitimately be refused. A 403 here means the session
