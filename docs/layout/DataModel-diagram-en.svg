@@ -1,0 +1,443 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 1026" width="1420" height="1026">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+    <clipPath id="clip-AskedQuestion"><rect x="620" y="230" width="160" height="192" rx="3"/></clipPath>
+    <clipPath id="clip-Company"><rect x="820" y="130" width="160" height="144" rx="3"/></clipPath>
+    <clipPath id="clip-Concept"><rect x="700" y="620" width="160" height="192" rx="3"/></clipPath>
+    <clipPath id="clip-Connector"><rect x="500" y="670" width="160" height="176" rx="3"/></clipPath>
+    <clipPath id="clip-ConnectorPort"><rect x="620" y="510" width="160" height="80" rx="3"/></clipPath>
+    <clipPath id="clip-FileFormat"><rect x="1210" y="170" width="160" height="192" rx="3"/></clipPath>
+    <clipPath id="clip-FormatGroup"><rect x="1120" y="400" width="160" height="128" rx="3"/></clipPath>
+    <clipPath id="clip-FormatSupport"><rect x="1140" y="30" width="160" height="144" rx="3"/></clipPath>
+    <clipPath id="clip-Framework"><rect x="410" y="60" width="160" height="144" rx="3"/></clipPath>
+    <clipPath id="clip-Player"><rect x="440" y="280" width="160" height="96" rx="3"/></clipPath>
+    <clipPath id="clip-Product"><rect x="580" y="30" width="160" height="160" rx="3"/></clipPath>
+    <clipPath id="clip-ProductGroup"><rect x="1010" y="170" width="160" height="128" rx="3"/></clipPath>
+    <clipPath id="clip-ProductType"><rect x="840" y="290" width="160" height="176" rx="3"/></clipPath>
+    <clipPath id="clip-ProgrammingLanguage"><rect x="230" y="180" width="160" height="144" rx="3"/></clipPath>
+    <clipPath id="clip-Protocol"><rect x="960" y="520" width="160" height="160" rx="3"/></clipPath>
+    <clipPath id="clip-QuestionPhrase"><rect x="160" y="430" width="160" height="96" rx="3"/></clipPath>
+    <clipPath id="clip-QuestionTemplate"><rect x="400" y="430" width="160" height="128" rx="3"/></clipPath>
+    <clipPath id="clip-StorageMedium"><rect x="1190" y="580" width="160" height="208" rx="3"/></clipPath>
+    <clipPath id="clip-Translation"><rect x="40" y="60" width="160" height="208" rx="3"/></clipPath>
+    <clipPath id="clip-Audit"><rect x="40" y="290" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-BackgroundTask"><rect x="40" y="320" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-Feed"><rect x="40" y="350" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-FollowUp"><rect x="40" y="380" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-ImportMapping"><rect x="40" y="410" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-Loadtest"><rect x="40" y="440" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-Media"><rect x="40" y="470" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-MediaGroup"><rect x="40" y="500" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-MediaGroupMember"><rect x="190" y="290" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-Process"><rect x="190" y="320" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-Proposal"><rect x="190" y="350" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-SchemaHistory"><rect x="190" y="380" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-Sequence"><rect x="190" y="410" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-UsageCatalog"><rect x="190" y="440" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-UsageEvent"><rect x="190" y="470" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-UsageStats"><rect x="190" y="500" width="90" height="24" rx="3"/></clipPath>
+    <clipPath id="clip-WorkerStats"><rect x="340" y="290" width="90" height="24" rx="3"/></clipPath>
+  </defs>
+  <rect width="1420" height="1026" fill="white"/>
+
+  <!-- Relationships -->
+  <path d="M 620 410 L 595 410 L 560 435.5652173913044" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)"/>
+  <path d="M 860 656 A 18 18 0 0 0 860 620" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)" stroke-dasharray="6,3"/>
+  <path d="M 780 546 L 805 546 L 859.7619047619048 466" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)"/>
+  <path d="M 620 562 L 595 562 L 586.734693877551 670" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)"/>
+  <path d="M 1210 350 L 1185 350 L 1191.578947368421 400" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)" stroke-dasharray="6,3"/>
+  <path d="M 1140 98 L 1115 98 L 740 107.8901098901099" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)"/>
+  <path d="M 1300 114 L 1325 114 L 1312.1052631578948 170" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)"/>
+  <path d="M 410 192 L 385 192 L 310 252" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)"/>
+  <path d="M 740 178 L 765 178 L 851.8 290" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)"/>
+  <path d="M 740 162 L 765 162 L 820 178.2962962962963" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)"/>
+  <path d="M 1000 342 L 1025 342 L 1051.4814814814815 298" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)" stroke-dasharray="6,3"/>
+  <path d="M 1000 326 A 18 18 0 0 0 1000 290" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)" stroke-dasharray="6,3"/>
+  <path d="M 320 498 L 345 498 L 400 496.3703703703704" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)"/>
+  <path d="M 620 294 L 600 294" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="597" y="297" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#999">Product</text>
+  <path d="M 780 294 L 800 294" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="297" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">ProductType</text>
+  <path d="M 780 294 L 800 294" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="297" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">Company</text>
+  <path d="M 780 294 L 800 294" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="297" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">FileFormat</text>
+  <path d="M 780 294 L 800 294" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="297" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">Protocol</text>
+  <path d="M 620 294 L 600 294" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="597" y="297" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#999">Connector</text>
+  <path d="M 780 294 L 800 294" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="297" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">FormatGroup</text>
+  <path d="M 780 294 L 800 294" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="297" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">Concept</text>
+  <path d="M 780 294 L 800 294" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="297" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">StorageMedium</text>
+  <path d="M 780 294 L 800 294" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="297" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">ProductGroup</text>
+  <path d="M 620 294 L 600 294" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="597" y="297" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#999">ProgrammingLanguage</text>
+  <path d="M 620 294 L 600 294" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="597" y="297" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#999">Framework</text>
+  <path d="M 620 326 L 600 326" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="597" y="329" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#999">Product</text>
+  <path d="M 780 326 L 800 326" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="329" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">ProductType</text>
+  <path d="M 780 326 L 800 326" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="329" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">Company</text>
+  <path d="M 780 326 L 800 326" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="329" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">FileFormat</text>
+  <path d="M 780 326 L 800 326" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="329" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">Protocol</text>
+  <path d="M 620 326 L 600 326" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="597" y="329" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#999">Connector</text>
+  <path d="M 780 326 L 800 326" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="329" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">FormatGroup</text>
+  <path d="M 780 326 L 800 326" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="329" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">Concept</text>
+  <path d="M 780 326 L 800 326" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="329" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">StorageMedium</text>
+  <path d="M 780 326 L 800 326" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="803" y="329" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">ProductGroup</text>
+  <path d="M 620 326 L 600 326" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="597" y="329" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#999">ProgrammingLanguage</text>
+  <path d="M 620 326 L 600 326" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="597" y="329" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#999">Framework</text>
+  <path d="M 200 92 L 220 92" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="223" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">Product</text>
+  <path d="M 200 92 L 220 92" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="223" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">ProductType</text>
+  <path d="M 200 92 L 220 92" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="223" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">Company</text>
+  <path d="M 200 92 L 220 92" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="223" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">FileFormat</text>
+  <path d="M 200 92 L 220 92" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="223" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">Protocol</text>
+  <path d="M 200 92 L 220 92" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="223" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">Connector</text>
+  <path d="M 200 92 L 220 92" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="223" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">FormatGroup</text>
+  <path d="M 200 92 L 220 92" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="223" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">Concept</text>
+  <path d="M 200 92 L 220 92" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="223" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">StorageMedium</text>
+  <path d="M 200 92 L 220 92" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="223" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">ProductGroup</text>
+  <path d="M 200 92 L 220 92" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="223" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">ProgrammingLanguage</text>
+  <path d="M 200 92 L 220 92" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="223" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#999">Framework</text>
+
+  <!-- Class boxes -->
+  <rect x="26" y="276" width="418" height="262" fill="none" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="6,4" rx="6"/>
+  <rect x="620" y="230" width="160" height="192" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="620" y="230" width="160" height="24" fill="#DCFCE7" clip-path="url(#clip-AskedQuestion)"/>
+  <text x="700" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>AskedQuestion</title>Asked question</text>
+  <rect x="761.3671875" y="409" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#f97316" stroke-width="1.5"/><text x="769.18359375" y="417" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">EV</text>
+  <line x1="620" y1="254" x2="780" y2="254" stroke="#333" stroke-width="1"/>
+  <text x="625" y="270.2" font-family="Arial, sans-serif" font-size="12" fill="#555">What one learner was</text>
+  <text x="625" y="286.2" font-family="Arial, sans-serif" font-size="12" fill="#555">asked, and how it went.</text>
+  <text x="625" y="302.2" font-family="Arial, sans-serif" font-size="12" fill="#555">One row per question</text>
+  <text x="625" y="318.2" font-family="Arial, sans-serif" font-size="12" fill="#555">shown — the whole</text>
+  <text x="625" y="334.2" font-family="Arial, sans-serif" font-size="12" fill="#555">memory of the app.</text>
+  <rect x="820" y="130" width="160" height="144" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="820" y="130" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-Company)"/>
+  <text x="900" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Company</text>
+  <rect x="961.3671875" y="261" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="969.18359375" y="269" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="820" y1="154" x2="980" y2="154" stroke="#333" stroke-width="1"/>
+  <text x="825" y="170.2" font-family="Arial, sans-serif" font-size="12" fill="#555">Whoever makes a product</text>
+  <text x="825" y="186.2" font-family="Arial, sans-serif" font-size="12" fill="#555">— its own record, never a</text>
+  <text x="825" y="202.2" font-family="Arial, sans-serif" font-size="12" fill="#555">string on the product,</text>
+  <text x="825" y="218.2" font-family="Arial, sans-serif" font-size="12" fill="#555">because a layperson</text>
+  <text x="825" y="234.2" font-family="Arial, sans-serif" font-size="12" fill="#555">confuses the maker with the</text>
+  <text x="825" y="250.2" font-family="Arial, sans-serif" font-size="12" fill="#555">thing it makes.</text>
+  <rect x="700" y="620" width="160" height="192" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="700" y="620" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-Concept)"/>
+  <text x="780" y="636" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Concept</text>
+  <rect x="841.3671875" y="799" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="849.18359375" y="807" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="700" y1="644" x2="860" y2="644" stroke="#333" stroke-width="1"/>
+  <text x="705" y="660.2" font-family="Arial, sans-serif" font-size="12" fill="#555">Something a person meets</text>
+  <text x="705" y="676.2" font-family="Arial, sans-serif" font-size="12" fill="#555">every day and nobody</text>
+  <text x="705" y="692.2" font-family="Arial, sans-serif" font-size="12" fill="#555">manufactures — a web</text>
+  <text x="705" y="708.2" font-family="Arial, sans-serif" font-size="12" fill="#555">address, the part of it</text>
+  <text x="705" y="724.2" font-family="Arial, sans-serif" font-size="12" fill="#555">before the first slash, the</text>
+  <text x="705" y="740.2" font-family="Arial, sans-serif" font-size="12" fill="#555">dot-something at the end.</text>
+  <rect x="500" y="670" width="160" height="176" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="500" y="670" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-Connector)"/>
+  <text x="580" y="686" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Connector</text>
+  <rect x="641.3671875" y="833" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="649.18359375" y="841" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="500" y1="694" x2="660" y2="694" stroke="#333" stroke-width="1"/>
+  <text x="505" y="710.2" font-family="Arial, sans-serif" font-size="12" fill="#555">The shape of a plug and the</text>
+  <text x="505" y="726.2" font-family="Arial, sans-serif" font-size="12" fill="#555">socket it fits — the one</text>
+  <text x="505" y="742.2" font-family="Arial, sans-serif" font-size="12" fill="#555">standard in this system a</text>
+  <text x="505" y="758.2" font-family="Arial, sans-serif" font-size="12" fill="#555">person can hold in their</text>
+  <text x="505" y="774.2" font-family="Arial, sans-serif" font-size="12" fill="#555">hand and still not be able to</text>
+  <text x="505" y="790.2" font-family="Arial, sans-serif" font-size="12" fill="#555">name.</text>
+  <rect x="620" y="510" width="160" height="80" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="620" y="510" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-ConnectorPort)"/>
+  <text x="700" y="526" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>ConnectorPort</title>Connector port</text>
+  <rect x="761.3671875" y="577" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="769.18359375" y="585" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="620" y1="534" x2="780" y2="534" stroke="#333" stroke-width="1"/>
+  <text x="625" y="550.2" font-family="Arial, sans-serif" font-size="12" fill="#555">One kind of device has one</text>
+  <text x="625" y="566.2" font-family="Arial, sans-serif" font-size="12" fill="#555">kind of socket — „ein</text>
+  <text x="625" y="582.2" font-family="Arial, sans-serif" font-size="12" fill="#555">Laptop hat HDMI&quot;.</text>
+  <rect x="1210" y="170" width="160" height="192" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="1210" y="170" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-FileFormat)"/>
+  <text x="1290" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>FileFormat</title>File format</text>
+  <rect x="1351.3671875" y="349" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="1359.18359375" y="357" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="1210" y1="194" x2="1370" y2="194" stroke="#333" stroke-width="1"/>
+  <text x="1215" y="210.2" font-family="Arial, sans-serif" font-size="12" fill="#555">A KIND of file, known to a</text>
+  <text x="1215" y="226.2" font-family="Arial, sans-serif" font-size="12" fill="#555">layperson by the letters</text>
+  <text x="1215" y="242.2" font-family="Arial, sans-serif" font-size="12" fill="#555">after the dot — and the</text>
+  <text x="1215" y="258.2" font-family="Arial, sans-serif" font-size="12" fill="#555">second half of the confusion</text>
+  <text x="1215" y="274.2" font-family="Arial, sans-serif" font-size="12" fill="#555">this system is about: what a</text>
+  <text x="1215" y="290.2" font-family="Arial, sans-serif" font-size="12" fill="#555">thing IS versus what it can</text>
+  <text x="1215" y="306.2" font-family="Arial, sans-serif" font-size="12" fill="#555">OPEN.</text>
+  <rect x="1120" y="400" width="160" height="128" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="1120" y="400" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-FormatGroup)"/>
+  <text x="1200" y="416" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>FormatGroup</title>Format group</text>
+  <rect x="1261.3671875" y="515" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="1269.18359375" y="523" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="1120" y1="424" x2="1280" y2="424" stroke="#333" stroke-width="1"/>
+  <text x="1125" y="440.2" font-family="Arial, sans-serif" font-size="12" fill="#555">What a file format is a KIND</text>
+  <text x="1125" y="456.2" font-family="Arial, sans-serif" font-size="12" fill="#555">of — a picture format, an</text>
+  <text x="1125" y="472.2" font-family="Arial, sans-serif" font-size="12" fill="#555">audio format, a</text>
+  <text x="1125" y="488.2" font-family="Arial, sans-serif" font-size="12" fill="#555">compression format.</text>
+  <rect x="1140" y="30" width="160" height="144" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="1140" y="30" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-FormatSupport)"/>
+  <text x="1220" y="46" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>FormatSupport</title>Format support</text>
+  <rect x="1281.3671875" y="161" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="1289.18359375" y="169" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="1140" y1="54" x2="1300" y2="54" stroke="#333" stroke-width="1"/>
+  <text x="1145" y="70.2" font-family="Arial, sans-serif" font-size="12" fill="#555">What one program can do</text>
+  <text x="1145" y="86.2" font-family="Arial, sans-serif" font-size="12" fill="#555">with one kind of file — the</text>
+  <text x="1145" y="102.2" font-family="Arial, sans-serif" font-size="12" fill="#555">fact behind „womit kann</text>
+  <text x="1145" y="118.2" font-family="Arial, sans-serif" font-size="12" fill="#555">man eine .pdf ansehen?&quot;,</text>
+  <text x="1145" y="134.2" font-family="Arial, sans-serif" font-size="12" fill="#555">and the reason that</text>
+  <text x="1145" y="150.2" font-family="Arial, sans-serif" font-size="12" fill="#555">question has several right</text>
+  <text x="1145" y="166.2" font-family="Arial, sans-serif" font-size="12" fill="#555">answers.</text>
+  <rect x="410" y="60" width="160" height="144" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="410" y="60" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-Framework)"/>
+  <text x="490" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Framework</text>
+  <rect x="551.3671875" y="191" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="559.18359375" y="199" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="410" y1="84" x2="570" y2="84" stroke="#333" stroke-width="1"/>
+  <text x="415" y="100.2" font-family="Arial, sans-serif" font-size="12" fill="#555">A ready-made scaffold</text>
+  <text x="415" y="116.2" font-family="Arial, sans-serif" font-size="12" fill="#555">somebody writes their own</text>
+  <text x="415" y="132.2" font-family="Arial, sans-serif" font-size="12" fill="#555">program inside — and it</text>
+  <text x="415" y="148.2" font-family="Arial, sans-serif" font-size="12" fill="#555">belongs to exactly one</text>
+  <text x="415" y="164.2" font-family="Arial, sans-serif" font-size="12" fill="#555">language.</text>
+  <rect x="440" y="280" width="160" height="96" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="440" y="280" width="160" height="24" fill="#DCFCE7" clip-path="url(#clip-Player)"/>
+  <text x="520" y="296" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Player</text>
+  <rect x="581.3671875" y="363" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="589.18359375" y="371" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="440" y1="304" x2="600" y2="304" stroke="#333" stroke-width="1"/>
+  <text x="445" y="320.2" font-family="Arial, sans-serif" font-size="12" fill="#555">One person&#39;s settings —</text>
+  <text x="445" y="336.2" font-family="Arial, sans-serif" font-size="12" fill="#555">which level of question they</text>
+  <text x="445" y="352.2" font-family="Arial, sans-serif" font-size="12" fill="#555">want, and in which</text>
+  <text x="445" y="368.2" font-family="Arial, sans-serif" font-size="12" fill="#555">language.</text>
+  <rect x="580" y="30" width="160" height="160" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="580" y="30" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-Product)"/>
+  <text x="660" y="46" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Product</text>
+  <rect x="721.3671875" y="177" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#22c55e" stroke-width="1.5"/><text x="729.18359375" y="185" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">AI</text>
+  <line x1="580" y1="54" x2="740" y2="54" stroke="#333" stroke-width="1"/>
+  <text x="585" y="70.2" font-family="Arial, sans-serif" font-size="12" fill="#555">A concrete thing somebody</text>
+  <text x="585" y="86.2" font-family="Arial, sans-serif" font-size="12" fill="#555">made: Chrome, Firefox,</text>
+  <text x="585" y="102.2" font-family="Arial, sans-serif" font-size="12" fill="#555">Google Search, Googlebot,</text>
+  <text x="585" y="118.2" font-family="Arial, sans-serif" font-size="12" fill="#555">Android. Exactly one type,</text>
+  <text x="585" y="134.2" font-family="Arial, sans-serif" font-size="12" fill="#555">exactly one maker.</text>
+  <rect x="1010" y="170" width="160" height="128" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="1010" y="170" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-ProductGroup)"/>
+  <text x="1090" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>ProductGroup</title>Product group</text>
+  <rect x="1151.3671875" y="285" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="1159.18359375" y="293" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="1010" y1="194" x2="1170" y2="194" stroke="#333" stroke-width="1"/>
+  <text x="1015" y="210.2" font-family="Arial, sans-serif" font-size="12" fill="#555">What a kind of thing is a</text>
+  <text x="1015" y="226.2" font-family="Arial, sans-serif" font-size="12" fill="#555">KIND of — a web service, a</text>
+  <text x="1015" y="242.2" font-family="Arial, sans-serif" font-size="12" fill="#555">document program, a</text>
+  <text x="1015" y="258.2" font-family="Arial, sans-serif" font-size="12" fill="#555">hardware component.</text>
+  <rect x="840" y="290" width="160" height="176" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="840" y="290" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-ProductType)"/>
+  <text x="920" y="306" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>ProductType</title>Product type</text>
+  <rect x="981.3671875" y="453" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#8b5cf6" stroke-width="1.5"/><text x="989.18359375" y="461" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">AT</text>
+  <line x1="840" y1="314" x2="1000" y2="314" stroke="#333" stroke-width="1"/>
+  <text x="845" y="330.2" font-family="Arial, sans-serif" font-size="12" fill="#555">A KIND of thing — browser,</text>
+  <text x="845" y="346.2" font-family="Arial, sans-serif" font-size="12" fill="#555">search engine, spider,</text>
+  <text x="845" y="362.2" font-family="Arial, sans-serif" font-size="12" fill="#555">operating system. Its</text>
+  <text x="845" y="378.2" font-family="Arial, sans-serif" font-size="12" fill="#555">purpose is the sentence</text>
+  <text x="845" y="394.2" font-family="Arial, sans-serif" font-size="12" fill="#555">that separates them.</text>
+  <rect x="230" y="180" width="160" height="144" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="230" y="180" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-ProgrammingLanguage)"/>
+  <text x="310" y="196" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>ProgrammingLanguage</title>Programming language</text>
+  <rect x="371.3671875" y="311" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="379.18359375" y="319" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="230" y1="204" x2="390" y2="204" stroke="#333" stroke-width="1"/>
+  <text x="235" y="220.2" font-family="Arial, sans-serif" font-size="12" fill="#555">The notation a program is</text>
+  <text x="235" y="236.2" font-family="Arial, sans-serif" font-size="12" fill="#555">written in — and the thing a</text>
+  <text x="235" y="252.2" font-family="Arial, sans-serif" font-size="12" fill="#555">layperson hears named</text>
+  <text x="235" y="268.2" font-family="Arial, sans-serif" font-size="12" fill="#555">daily without ever being told</text>
+  <text x="235" y="284.2" font-family="Arial, sans-serif" font-size="12" fill="#555">what one is.</text>
+  <rect x="960" y="520" width="160" height="160" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="960" y="520" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-Protocol)"/>
+  <text x="1040" y="536" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Protocol</text>
+  <rect x="1101.3671875" y="667" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="1109.18359375" y="675" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="960" y1="544" x2="1120" y2="544" stroke="#333" stroke-width="1"/>
+  <text x="965" y="560.2" font-family="Arial, sans-serif" font-size="12" fill="#555">An agreement two</text>
+  <text x="965" y="576.2" font-family="Arial, sans-serif" font-size="12" fill="#555">programs follow so they can</text>
+  <text x="965" y="592.2" font-family="Arial, sans-serif" font-size="12" fill="#555">talk to each other — and</text>
+  <text x="965" y="608.2" font-family="Arial, sans-serif" font-size="12" fill="#555">almost always an</text>
+  <text x="965" y="624.2" font-family="Arial, sans-serif" font-size="12" fill="#555">abbreviation nobody has</text>
+  <text x="965" y="640.2" font-family="Arial, sans-serif" font-size="12" fill="#555">ever been told the long form</text>
+  <text x="965" y="656.2" font-family="Arial, sans-serif" font-size="12" fill="#555">of.</text>
+  <rect x="160" y="430" width="160" height="96" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="160" y="430" width="160" height="24" fill="#FEF3C7" clip-path="url(#clip-QuestionPhrase)"/>
+  <text x="240" y="446" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>QuestionPhrase</title>Question phrase</text>
+  <rect x="301.3671875" y="513" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="309.18359375" y="521" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="160" y1="454" x2="320" y2="454" stroke="#333" stroke-width="1"/>
+  <text x="165" y="470.2" font-family="Arial, sans-serif" font-size="12" fill="#555">The wording of one</text>
+  <text x="165" y="486.2" font-family="Arial, sans-serif" font-size="12" fill="#555">template in one language,</text>
+  <text x="165" y="502.2" font-family="Arial, sans-serif" font-size="12" fill="#555">with the placeholders its</text>
+  <text x="165" y="518.2" font-family="Arial, sans-serif" font-size="12" fill="#555">roles fill.</text>
+  <rect x="400" y="430" width="160" height="128" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="400" y="430" width="160" height="24" fill="#FEF3C7" clip-path="url(#clip-QuestionTemplate)"/>
+  <text x="480" y="446" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>QuestionTemplate</title>Question template</text>
+  <rect x="541.3671875" y="545" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="549.18359375" y="553" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="400" y1="454" x2="560" y2="454" stroke="#333" stroke-width="1"/>
+  <text x="405" y="470.2" font-family="Arial, sans-serif" font-size="12" fill="#555">One KIND of question,</text>
+  <text x="405" y="486.2" font-family="Arial, sans-serif" font-size="12" fill="#555">declared as data: which</text>
+  <text x="405" y="502.2" font-family="Arial, sans-serif" font-size="12" fill="#555">records fill its roles, and</text>
+  <text x="405" y="518.2" font-family="Arial, sans-serif" font-size="12" fill="#555">where the right answer</text>
+  <text x="405" y="534.2" font-family="Arial, sans-serif" font-size="12" fill="#555">comes from. No wording.</text>
+  <rect x="1190" y="580" width="160" height="208" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="1190" y="580" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-StorageMedium)"/>
+  <text x="1270" y="596" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>StorageMedium</title>Storage medium</text>
+  <rect x="1331.3671875" y="775" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="1339.18359375" y="783" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="1190" y1="604" x2="1350" y2="604" stroke="#333" stroke-width="1"/>
+  <text x="1195" y="620.2" font-family="Arial, sans-serif" font-size="12" fill="#555">A thing bytes sit on — a</text>
+  <text x="1195" y="636.2" font-family="Arial, sans-serif" font-size="12" fill="#555">disc, a disk, a card, a stick.</text>
+  <text x="1195" y="652.2" font-family="Arial, sans-serif" font-size="12" fill="#555">You can hold it, and nobody</text>
+  <text x="1195" y="668.2" font-family="Arial, sans-serif" font-size="12" fill="#555">asks who made it.</text>
+  <rect x="40" y="60" width="160" height="208" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="40" y="60" width="160" height="24" fill="#E0E7FF" clip-path="url(#clip-Translation)"/>
+  <text x="120" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Translation</text>
+  <rect x="181.3671875" y="255" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="189.18359375" y="263" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <line x1="40" y1="84" x2="200" y2="84" stroke="#333" stroke-width="1"/>
+  <text x="45" y="100.2" font-family="Arial, sans-serif" font-size="12" fill="#555">One record&#39;s wording in one</text>
+  <text x="45" y="116.2" font-family="Arial, sans-serif" font-size="12" fill="#555">language — the noun, what</text>
+  <text x="45" y="132.2" font-family="Arial, sans-serif" font-size="12" fill="#555">it is for, and the grammar a</text>
+  <text x="45" y="148.2" font-family="Arial, sans-serif" font-size="12" fill="#555">correct sentence about it</text>
+  <text x="45" y="164.2" font-family="Arial, sans-serif" font-size="12" fill="#555">needs.</text>
+  <rect x="40" y="290" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="40" y="290" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-Audit)"/>
+  <text x="85" y="306" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Audit</text>
+  <rect x="40" y="320" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="40" y="320" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-BackgroundTask)"/>
+  <text x="85" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>BackgroundTask</title>Background task</text>
+  <rect x="40" y="350" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="40" y="350" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-Feed)"/>
+  <text x="85" y="366" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Feed</text>
+  <rect x="40" y="380" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="40" y="380" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-FollowUp)"/>
+  <text x="85" y="396" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>FollowUp</title>Follow-up</text>
+  <rect x="40" y="410" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="40" y="410" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-ImportMapping)"/>
+  <text x="85" y="426" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>ImportMapping</title>Import mapping</text>
+  <rect x="40" y="440" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="40" y="440" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-Loadtest)"/>
+  <text x="85" y="456" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Loadtest</text>
+  <rect x="40" y="470" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="40" y="470" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-Media)"/>
+  <text x="85" y="486" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Media</text>
+  <rect x="40" y="500" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="40" y="500" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-MediaGroup)"/>
+  <text x="85" y="516" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>MediaGroup</title>Media group</text>
+  <rect x="190" y="290" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="190" y="290" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-MediaGroupMember)"/>
+  <text x="235" y="306" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>MediaGroupMember</title>Media group member</text>
+  <rect x="190" y="320" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="190" y="320" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-Process)"/>
+  <text x="235" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Process</text>
+  <rect x="190" y="350" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="190" y="350" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-Proposal)"/>
+  <text x="235" y="366" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Proposal</text>
+  <rect x="190" y="380" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="190" y="380" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-SchemaHistory)"/>
+  <text x="235" y="396" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>SchemaHistory</title>Schema history</text>
+  <rect x="190" y="410" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="190" y="410" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-Sequence)"/>
+  <text x="235" y="426" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Sequence</text>
+  <rect x="190" y="440" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="190" y="440" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-UsageCatalog)"/>
+  <text x="235" y="456" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>UsageCatalog</title>Usage catalog</text>
+  <rect x="190" y="470" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="190" y="470" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-UsageEvent)"/>
+  <text x="235" y="486" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>UsageEvent</title>Usage event</text>
+  <rect x="190" y="500" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="190" y="500" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-UsageStats)"/>
+  <text x="235" y="516" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>UsageStats</title>Usage stats</text>
+  <rect x="340" y="290" width="90" height="24" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+  <rect x="340" y="290" width="90" height="24" fill="#9ca3af" clip-path="url(#clip-WorkerStats)"/>
+  <text x="385" y="306" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold"><title>WorkerStats</title>Worker stats</text>
+
+  <!-- Legend -->
+  <text x="20" y="896" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Areas:</text>
+  <text x="160" y="896" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Categories:</text>
+  <text x="302.0537109375" y="896" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Notation:</text>
+  <text x="727.16943359375" y="896" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Types:</text>
+  <rect x="20" y="906" width="14" height="14" fill="#E0E7FF" stroke="#333" stroke-width="1"/>
+  <text x="40" y="916" font-family="Arial, sans-serif" font-size="11">Facts</text>
+  <rect x="20" y="926" width="14" height="14" fill="#FEF3C7" stroke="#333" stroke-width="1"/>
+  <text x="40" y="936" font-family="Arial, sans-serif" font-size="11">Questions</text>
+  <rect x="20" y="946" width="14" height="14" fill="#DCFCE7" stroke="#333" stroke-width="1"/>
+  <text x="40" y="956" font-family="Arial, sans-serif" font-size="11">History</text>
+  <rect x="20" y="966" width="14" height="14" fill="#9ca3af" stroke="#333" stroke-width="1"/>
+  <text x="40" y="976" font-family="Arial, sans-serif" font-size="11">System</text>
+  <rect x="160" y="906" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="1.5"/><text x="167.81640625" y="914" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">SD</text>
+  <text x="184" y="916" font-family="Arial, sans-serif" font-size="11"><title>Shared master data: organizations, certifications, lookup tables.</title>Reference Data</text>
+  <rect x="160" y="926" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#8b5cf6" stroke-width="1.5"/><text x="167.81640625" y="934" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">AT</text>
+  <text x="184" y="936" font-family="Arial, sans-serif" font-size="11"><title>Technical specification or product type definition.</title>Asset Type</text>
+  <rect x="160" y="946" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#22c55e" stroke-width="1.5"/><text x="167.81640625" y="954" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">AI</text>
+  <text x="184" y="956" font-family="Arial, sans-serif" font-size="11"><title>Individual physical item identified by serial number or unique ID.</title>Asset Instance</text>
+  <rect x="160" y="966" width="15.6328125" height="11" rx="3" fill="#fff" stroke="#f97316" stroke-width="1.5"/><text x="167.81640625" y="974" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#111">EV</text>
+  <text x="184" y="976" font-family="Arial, sans-serif" font-size="11"><title>What happens to assets over time: allocation, maintenance, leasing, usage logs.</title>Operational Event</text>
+  <path d="M 302.0537109375 912 L 338.0537109375 912" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)"/>
+  <text x="348.0537109375" y="916" font-family="Arial, sans-serif" font-size="11">required reference</text>
+  <path d="M 302.0537109375 932 L 338.0537109375 932" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="6,3" marker-end="url(#arrowhead)"/>
+  <text x="348.0537109375" y="936" font-family="Arial, sans-serif" font-size="11">optional reference</text>
+  <path d="M 302.0537109375 952 L 338.0537109375 952" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="2,2" marker-end="url(#arrowhead)"/>
+  <text x="348.0537109375" y="956" font-family="Arial, sans-serif" font-size="11">read-only reference</text>
+  <path d="M 302.0537109375 972 L 338.0537109375 972" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="8,2,2,2" marker-end="url(#arrowhead)"/>
+  <text x="348.0537109375" y="976" font-family="Arial, sans-serif" font-size="11">polymorphic reference — one arrow per permitted target, no foreign key</text>
+  <path d="M 302.0537109375 992 L 322.0537109375 992" fill="none" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)"/>
+  <text x="348.0537109375" y="996" font-family="Arial, sans-serif" font-size="11">drawn short: the target is a hub, or the reference is read-only</text>
+  <text x="727.16943359375" y="916" font-family="Arial, sans-serif" font-size="10" font-weight="bold">Enums:</text>
+  <rect x="769.07080078125" y="907" width="46.52197265625" height="12" fill="#E0E0E0" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="772.07080078125" y="915" font-family="Arial, sans-serif" font-size="9">EntityKind</text>
+  <rect x="820.5927734375" y="907" width="46.04296875" height="12" fill="#E0E0E0" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="823.5927734375" y="915" font-family="Arial, sans-serif" font-size="9">Language</text>
+  <rect x="871.6357421875" y="907" width="27.515625" height="12" fill="#E0E0E0" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="874.6357421875" y="915" font-family="Arial, sans-serif" font-size="9">Level</text>
+  <rect x="904.1513671875" y="907" width="51.5185546875" height="12" fill="#E0E0E0" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="907.1513671875" y="915" font-family="Arial, sans-serif" font-size="9">entityName</text>
+  <rect x="960.669921875" y="907" width="64.02099609375" height="12" fill="#DCFCE7" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="963.669921875" y="915" font-family="Arial, sans-serif" font-size="9">AnswerQuality</text>
+  <rect x="1029.69091796875" y="907" width="52.02392578125" height="12" fill="#E0E7FF" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="1032.69091796875" y="915" font-family="Arial, sans-serif" font-size="9">FileSupport</text>
+  <rect x="769.07080078125" y="923" width="60.53173828125" height="12" fill="#FEF3C7" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="772.07080078125" y="931" font-family="Arial, sans-serif" font-size="9">TemplateKind</text>
+  <rect x="834.6025390625" y="923" width="36.01904296875" height="12" fill="#E0E7FF" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="837.6025390625" y="931" font-family="Arial, sans-serif" font-size="9">Gender</text>
+  <rect x="875.62158203125" y="923" width="51.52734375" height="12" fill="#9ca3af" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="878.62158203125" y="931" font-family="Arial, sans-serif" font-size="9">AuditAction</text>
+  <rect x="932.14892578125" y="923" width="90.55078125" height="12" fill="#9ca3af" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="935.14892578125" y="931" font-family="Arial, sans-serif" font-size="9">BackgroundTaskKind</text>
+  <rect x="769.07080078125" y="939" width="93.55224609375" height="12" fill="#9ca3af" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="772.07080078125" y="947" font-family="Arial, sans-serif" font-size="9">BackgroundTaskState</text>
+  <rect x="867.623046875" y="939" width="64.025390625" height="12" fill="#9ca3af" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="870.623046875" y="947" font-family="Arial, sans-serif" font-size="9">ProcessStatus</text>
+  <rect x="936.6484375" y="939" width="66.53466796875" height="12" fill="#9ca3af" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="939.6484375" y="947" font-family="Arial, sans-serif" font-size="9">ProposalAction</text>
+  <rect x="1008.18310546875" y="939" width="67.03564453125" height="12" fill="#9ca3af" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="1011.18310546875" y="947" font-family="Arial, sans-serif" font-size="9">ProposalStatus</text>
+
+  <!-- Watermark -->
+  <text x="1405" y="896" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#555">AI for Development Engineers</text>
+  <text x="1405" y="910" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#555">Rapid Application Prototype <tspan fill="#0066cc">(http://github.com/aide-examples)</tspan></text>
+  <text x="1405" y="924" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#555">8. Dezember 2026</text>
+</svg>
